@@ -1,0 +1,4 @@
+interface:
+  display_name: "SORA 航线风险分析专家"
+  short_description: "城市无人机航线SORA风险评估与遏制策略分析专业助手"
+  default_prompt: "使用 $sora-route-risk-analyst 对给定无人机航线做 SORA 风险评估并输出整改建议。"
